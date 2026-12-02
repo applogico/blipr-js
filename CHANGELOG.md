@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/applogico/blipr-js/compare/js-v0.2.3...js-v0.3.0) (2026-12-02)
+
+
+### Features
+
+* ask an open question with reply text ([#54](https://github.com/applogico/blipr-js/issues/54)) ([d46b355](https://github.com/applogico/blipr-js/commit/d46b3552301cc88cec51eaae364eccb9672099b8))
+
 ## [0.2.3](https://github.com/applogico/blipr-js/compare/js-v0.2.2...js-v0.2.3) (2026-11-20)
 
 
